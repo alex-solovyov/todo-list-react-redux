@@ -1,0 +1,125 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #fafafa;
+  border-radius: 10px;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+.item:hover {
+  background: #f3f3fb;
+  box-shadow: 0 1px 6px rgba(108, 99, 255, 0.08);
+}
+
+.dragHandle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #ccc;
+  cursor: grab;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: color 0.15s, background 0.15s;
+}
+
+.dragHandle:hover {
+  color: #6c63ff;
+  background: #eee;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.checkbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.checkbox input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.checkmark {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #d0d0d0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.checkbox input:checked + .checkmark {
+  background: #6c63ff;
+  border-color: #6c63ff;
+}
+
+.checkbox input:checked + .checkmark::after {
+  content: '';
+  display: block;
+  width: 5px;
+  height: 9px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin: 2px auto 0;
+}
+
+.text {
+  flex: 1;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  cursor: default;
+  transition: color 0.2s;
+  min-width: 0;
+  word-break: break-word;
+}
+
+.text.completed {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+.editInput {
+  flex: 1;
+  padding: 4px 8px;
+  font-size: 0.95rem;
+  border: 2px solid #6c63ff;
+  border-radius: 6px;
+  outline: none;
+  min-width: 0;
+}
+
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  transition: color 0.15s, background 0.15s;
+}
+
+.deleteBtn:hover {
+  color: #e74c3c;
+  background: #fdecea;
+}
